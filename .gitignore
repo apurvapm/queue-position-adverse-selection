@@ -3,5 +3,5 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .pytest_cache/
-data/
+/data/
 README_dev.md
