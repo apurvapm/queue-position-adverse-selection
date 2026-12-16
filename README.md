@@ -1,8 +1,8 @@
 # LOB Intelligence: can passive market making on BTCUSDT make money?
 
-A study of passive market making on the Binance USD-M BTCUSDT perpetual, built on a full replay of the
-order book. The question: can a small (0.001 BTC) passive quoting strategy earn the spread after adverse
-selection and fees, on days the models never saw?
+Can you make money by posting small limit orders on the Binance BTCUSDT perpetual and collecting the spread?
+I tried to find out. I rebuilt the order book from raw exchange data for 24 days and replayed it with
+0.001 BTC orders, then tested every idea on days the models had never seen.
 
 ## Summary
 
